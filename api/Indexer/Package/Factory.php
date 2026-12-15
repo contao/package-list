@@ -191,7 +191,10 @@ class Factory
                     return $curr;
                 }
 
-                return strtotime($versions[$prev]['time']) > strtotime($versions[$curr]['time']) ? $prev : $curr;
+                $prevTime = strtotime($versions[$prev]['time'] ?? '');
+                $currTime = strtotime($versions[$curr]['time'] ?? '');
+
+                return false !== $prevTime && (false === $currTime || $prevTime > $currTime) ? $prev : $curr;
             },
         );
 
