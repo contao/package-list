@@ -64,7 +64,7 @@ class IndexCommand extends Command
             ->addArgument('packages', InputArgument::OPTIONAL | InputArgument::IS_ARRAY, 'The packages to index (optional).')
             ->addOption('with-stats', null, InputOption::VALUE_NONE, 'Also update statistics (should run less often / generates more API calls).')
             ->addOption('dry-run', null, InputOption::VALUE_NONE, 'Do not index any data. Very useful together with -vvv.')
-            ->addOption('clear-index', null, InputOption::VALUE_NONE, 'Clears algolia indexes completely (full re-index).')
+            ->addOption('clear-index', null, InputOption::VALUE_NONE, 'Clears indexes completely (full re-index).')
         ;
     }
 
