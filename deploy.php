@@ -10,6 +10,7 @@ set('shared_dirs', ['var/log', 'var/loupe', 'var/metadata']);
 set('writable_dirs', ['var']);
 
 set('allow_anonymous_stats', false);
+set('keep_releases', 3);
 
 host('r71.hostingwerk.de')
     ->set('remote_user', 'extensions')
