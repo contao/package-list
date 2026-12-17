@@ -62,5 +62,16 @@
     "browserslist": [
         "defaults"
     ],
-    "packageManager": "npm@11.1.0"
+    "packageManager": "npm@11.1.0",
+    "allowScripts": {
+        "core-js@3.51.0": true,
+        "cwebp-bin@7.0.1": true,
+        "gifsicle@5.3.0": true,
+        "mozjpeg@7.1.1": true,
+        "optipng-bin@7.0.1": true,
+        "pngquant-bin@6.0.1": true,
+        "sharp@0.33.5": true,
+        "yorkie@2.0.0": true,
+        "@parcel/watcher@2.6.0": true
+    }
 }
